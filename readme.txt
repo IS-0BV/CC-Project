@@ -9,10 +9,16 @@ It's a daily process, and I want to explore how my sighting times shift througho
 
 SIDE NOTES:
 
-- Illumination percentages and sighting times were intentionally left blank for moons I did not personally observe. Instead, I used shape categories to keep the data collection more personal and reflective of my own observations.
+CODE STRUCTURE: 
+
+Main sketch: 359 lines
+Moon class: 110 lines
+Particle class: 33 lines
 
 INTERACTING WITH FINAL SKETCH
 
 - Hover over individual moons to view their data.
 - Press spacebar or click the pause/play button to control the clock animation.
+
+- Illumination percentages and sighting times were intentionally left blank for moons I did not personally observe. Instead, I used shape categories to keep the data collection more personal and reflective of my own observations.
 
