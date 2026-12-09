@@ -87,7 +87,7 @@ for (int i = 0; i < moons.length; i++) {
   }
 }
 
-// Update the animation and display every Moon
+// update animation + display every Moon
 for (int i = 0; i < moons.length; i++) {
 
   moons[i].updateAnimation(
@@ -100,7 +100,7 @@ for (int i = 0; i < moons.length; i++) {
   }
 }
 
-// Draw the hovered Moon above the others
+// draw hovered Moon above  others
 if (hoveredMoon != null) {
   hoveredMoon.display();
   hoveredMoon.showDetails();
