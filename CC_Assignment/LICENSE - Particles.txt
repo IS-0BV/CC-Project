@@ -1,0 +1,176 @@
+package dev.thelumiereguy.creative_coding_compose.examples.particles
+
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material.Slider
+import androidx.compose.material.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.dp
+import dev.romainguy.kotlin.math.Float2
+import dev.romainguy.kotlin.math.distance
+import kotlin.math.cos
+import kotlin.math.sin
+import kotlin.random.Random
+
+@Composable
+fun ParticleSet(modifier: Modifier) {
+
+    var minDistance by remember {
+        mutableStateOf(125f)
+    }
+
+    BoxWithConstraints {
+
+        val localDensity = LocalDensity.current
+
+        val maxWidth = remember {
+            maxWidth.value * localDensity.density
+        }
+
+        val maxHeight = remember {
+            maxHeight.value * localDensity.density
+        }
+
+        var points by remember {
+            mutableStateOf(
+                List(200) { index ->
+                    Particle.newInstance(
+                        index,
+                        maxWidth,
+                        maxHeight
+                    )
+                }
+            )
+        }
+
+
+        Canvas(
+            modifier = Modifier.then(
+                modifier
+            ),
+        ) {
+
+            val ignoreSet = mutableSetOf<Particle>()
+
+            points = points.mapIndexed { index, (position, direction, speed) ->
+
+                drawCircle(
+                    Color.White,
+                    center = Offset(position.x, position.y),
+                    radius = 5f
+                )
+
+                val newPosition = (position + (direction * speed))
+
+                val newDirectionX = if (newPosition.x in (0f..maxWidth)) {
+                    direction.x
+                } else {
+                    -direction.x
+                }
+
+                val newDirectionY = if (newPosition.y in (0f..maxHeight)) {
+                    direction.y
+                } else {
+                    -direction.y
+                }
+
+                points.filter {
+                    it !in ignoreSet
+                }.forEach {
+
+                    val distance = distance(position, it.position)
+
+                    if (distance < minDistance) {
+                        drawLine(
+                            Color.White,
+                            start = Offset(position.x, position.y),
+                            end = Offset(it.position.x, it.position.y),
+                            strokeWidth = 1f,
+                            cap = StrokeCap.Round
+                        )
+                        ignoreSet.add(it)
+                    }
+                }
+
+                Particle(
+                    newPosition,
+                    direction.copy(
+                        newDirectionX,
+                        newDirectionY
+                    ),
+                    speed
+                )
+            }
+        }
+
+
+        Column(
+            modifier = Modifier
+                .align(Alignment.BottomCenter)
+                .padding(all = 50.dp)
+                .fillMaxWidth()
+        ) {
+
+            Row(
+                horizontalArrangement = Arrangement.SpaceBetween,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 10.dp)
+            ) {
+                Text(text = "-10f", color = Color.White)
+                Text(text = "Min Distance = $minDistance", color = Color.White)
+                Text(text = "1000f", color = Color.White)
+            }
+
+            Spacer(modifier = Modifier.height(10.dp))
+
+            Slider(
+                valueRange = 10f..1000f,
+                onValueChange = {
+                    minDistance = it
+                },
+                value = minDistance,
+            )
+        }
+    }
+}
+
+
+data class Particle(
+    val position: Float2,
+    val direction: Float2,
+    val speed: Float
+) {
+    companion object {
+        fun newInstance(index: Int, maxWidth: Float, maxHeight: Float): Particle {
+            return Particle(
+                position = Float2(
+                    Random.nextFloat() * maxWidth,
+                    Random.nextFloat() * maxHeight
+                ),
+                direction = Float2(
+                    Random.nextFloat() * cos(index.toFloat()),
+                    Random.nextFloat() * sin(index.toFloat())
+                ),
+                speed = 2f
+            )
+        }
+    }
+}

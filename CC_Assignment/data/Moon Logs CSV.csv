@@ -1,0 +1,101 @@
+day,date,status,time,shape,illumination
+1,12/10/2026,Not Seen,,Crescent,
+2,13/10/2026,Not Seen,,Crescent,
+3,14/10/2026,Not Seen,,Crescent,
+4,15/10/2026,Not Seen,,Crescent,
+5,16/10/2026,Seen,18:42,Crescent,30.0
+6,17/10/2026,Seen,19:39,Crescent,39.0
+7,18/10/2026,Not Seen,,Half,
+8,19/10/2026,Not Seen,,Half,
+9,20/10/2026,Seen,18:25,Three-Quarter,67.0
+10,21/10/2026,Not Seen,,Three-Quarter,
+11,22/10/2026,Seen,18:34,Three-Quarter,84.0
+12,23/10/2026,Seen,22:19,Three-Quarter,91.0
+13,24/10/2026,Seen,23:33,Full,96.0
+14,25/10/2026,Not Seen,,Full,
+15,26/10/2026,Seen,02:15,Full,100
+16,27/10/2026,Seen,19:24,Full,99.0
+17,28/10/2026,Seen,19:48,Full,93.0
+18,29/10/2026,Seen,20:57,Three-Quarter,84.0
+19,30/10/2026,Not Seen,,Three-Quarter,
+20,31/10/2026,Seen,22:17,Three-Quarter,65.0
+21,01/11/2026,Seen,01:07,Half,54.0
+22,02/11/2026,Seen,02:35,Half,43.0
+23,03/11/2026,Not Seen,,Crescent,
+24,04/11/2026,Not Seen,,Crescent,
+25,05/11/2026,Not Seen,,Crescent,
+26,06/11/2026,Not Seen,,Crescent,
+27,07/11/2026,Not Seen,,Crescent,
+28,08/11/2026,Not Seen,,New Moon,
+29,09/11/2026,Not Seen,,New Moon,
+30,10/11/2026,Not Seen,,New Moon,
+31,11/11/2026,Not Seen,,Crescent,
+32,12/11/2026,Not Seen,,Crescent,
+33,13/11/2026,Seen,12:47,Crescent,16.0
+34,14/11/2026,Seen,14:31,Crescent,23.0
+35,15/11/2026,Seen,16:24,Crescent,31.0
+36,16/11/2026,Seen,19:21,Half,41.0
+37,17/11/2026,Seen,16:15,Half,51.0
+38,18/11/2026,Seen,20:15,Half,60.0
+39,19/11/2026,Seen,19:26,Three-Quarter,70.0
+40,20/11/2026,Seen,15:39,Three-Quarter,79.0
+41,21/11/2026,Seen,16:24,Three-Quarter,87.0
+42,22/11/2026,Seen,15:52,Full,94.0
+43,23/11/2026,Seen,16:13,Full,97.0
+44,24/11/2026,Seen,17:12,Full,100
+45,25/11/2026,Seen,16:44,Full,99.0
+46,26/11/2026,Seen,20:49,Full,95.0
+47,27/11/2026,Seen,21:16,Three-Quarter,88.0
+48,28/11/2026,Seen,22:10,Three-Quarter,79.0
+49,29/11/2026,Seen,23:02,Three-Quarter,67.0
+50,30/11/2026,Not Seen,,Half,
+51,01/12/2026,Not Seen,,Half,
+52,02/12/2026,Seen,02:33,Crescent,32.0
+53,03/12/2026,Not Seen,,Crescent,
+54,04/12/2026,Not Seen,,Crescent,
+55,05/12/2026,Seen,04:14,Crescent,18.0
+56,06/12/2026,Not Seen,,Crescent,
+57,07/12/2026,Not Seen,,Crescent,
+58,08/12/2026,Not Seen,,Crescent,
+59,09/12/2026,Not Seen,,New Moon,
+60,10/12/2026,Not Seen,,New Moon,
+61,11/12/2026,Future,,Crescent,
+62,12/12/2026,Future,,Crescent,
+63,13/12/2026,Future,,Crescent,
+64,14/12/2026,Future,,Crescent,
+65,15/12/2026,Future,,Crescent,
+66,16/12/2026,Future,,Half,
+67,17/12/2026,Future,,Half,
+68,18/12/2026,Future,,Three-Quarter,
+69,19/12/2026,Future,,Three-Quarter,
+70,20/12/2026,Future,,Three-Quarter,
+71,21/12/2026,Future,,Full,
+72,22/12/2026,Future,,Full,
+73,23/12/2026,Future,,Full,
+74,24/12/2026,Future,,Full,
+75,25/12/2026,Future,,Full,
+76,26/12/2026,Future,,Full,
+77,27/12/2026,Future,,Three-Quarter,
+78,28/12/2026,Future,,Three-Quarter,
+79,29/12/2026,Future,,Three-Quarter,
+80,30/12/2026,Future,,Half,
+81,31/12/2026,Future,,Half,
+82,01/01/2027,Future,,Crescent,
+83,02/01/2027,Future,,Crescent,
+84,03/01/2027,Future,,Crescent,
+85,04/01/2027,Future,,Crescent,
+86,05/01/2027,Future,,Crescent,
+87,06/01/2027,Future,,Crescent,
+88,07/01/2027,Future,,New Moon,
+89,08/01/2027,Future,,New Moon,
+90,09/01/2027,Future,,New Moon,
+91,10/01/2027,Future,,Crescent,
+92,11/01/2027,Future,,Crescent,
+93,12/01/2027,Future,,Crescent,
+94,13/01/2027,Future,,Crescent,
+95,14/01/2027,Future,,Crescent,
+96,15/01/2027,Future,,Half,
+97,16/01/2027,Future,,Half,
+98,17/01/2027,Future,,Three-Quarter,
+99,18/01/2027,Future,,Three-Quarter,
+100,19/01/2027,Future,,Three-Quarter,
